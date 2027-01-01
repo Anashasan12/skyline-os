@@ -1,0 +1,7 @@
+flag="$HOME/.config/skyline-layout-done"
+[ -e "$flag" ] && exit 0
+sleep 8
+for i in $(seq 20); do
+  busctl --user call org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell evaluateScript s "$(cat /usr/share/skyline/layout.js)" && touch "$flag" && exit 0
+  sleep 2
+done

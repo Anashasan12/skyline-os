@@ -1,0 +1,3 @@
+echo 'live:skyline' | chpasswd
+rm -f /etc/os-release
+printf 'NAME="Skyline OS"\nPRETTY_NAME="Skyline OS"\nID=arch\n' > /etc/os-release
