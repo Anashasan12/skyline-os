@@ -1,0 +1,11 @@
+plasma-meta
+sddm
+konsole
+dolphin
+kate
+elisa
+firefox
+networkmanager
+bluez
+noto-fonts
+qt6-svg
